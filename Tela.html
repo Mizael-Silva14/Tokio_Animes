@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+<head>
+<meta charset="UTF-8"/>
+<title>Tokio Animes</title>
+<link rel="stylesheet" href="Tela.css"/>
+</head>
+
+<body>
+
+    <header>
+        <div>
+            <h3>Tokio Animes</h3>
+
+            <!--Botão de login-->
+            <a href="Login.html"><button>Login</button></a>
+        </div>
+
+        <div>
+            <!--Nav-links-->
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#">Inicio</a></li>
+                    <li><a href="#">Histórico</a></li>
+                    <li><a href="#">Favoritos</a></li>
+                    <li><a href="#">Gênero</a></li>
+                </ul>
+            </nav>
+
+            <!--Código da barra de pesquisa-->
+            <form action="/buscar" method="GET">
+            <label for="pesquisa">Pesquisar:</label>
+            <input type="search" id="pesquisa" name="q" placeholder="Pesquisar" class="pesquisa">
+            <button type="submit">Buscar</button>
+            </form>
+        </div>
+    </header>
+
+    <div>
+        <nav class="acao">
+            <h2>Ação</h2>
+
+        </nav>
+    </div> <!--carrossel de animes-->
+    <br>
+     <section class="slider">
+            <div class="slider-con">  
+                <div class="slide-box primeiro">
+                    <a href="#"><img src="img/TwoHH.jpg" alt=""></a>
+                </div>
+                <div class="slide-box">
+                    <a href="#"><img src="img/Twore0.jpg" alt=""></a>
+                </div>
+                <div class="slide-box">
+                    <a href="#"><img src="img/TwoSH.jpg" alt=""></a>
+                </div>
+                <div class="slide-box">
+                    <a href="#"><img src="img/TwoMT.jpg" alt=""></a>
+                </div>
+            </div>
+        </section>
+
+</body>
+</html>

@@ -1,0 +1,94 @@
+body {
+    background-image: url(img/anitoq.jpg);
+    background-size: 100%;
+    display: flex;
+    align-items: center;
+    
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    color: rgb(234, 233, 233);
+    transform: translateY(-70%);
+    transform: translateX(50%);
+
+}
+
+.fa-solid{
+    color: rgb(234, 233, 233);
+    transform: translateX(-130px);
+}
+
+h2 {
+    font-size: 30px;
+    color: rgb(234, 233, 233);
+}
+
+.ext {
+    height: 490px;
+    width: 390px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    flex-direction: column;
+    margin-top: 140px;
+    background-color: rgba(0, 0, 0, 0.516);
+    transform: translateX(170%);
+    
+}
+
+img {
+    display: flex;
+    height: 70px;
+    width: 70px;
+}
+
+i {
+    position: relative;
+    left: 125px;
+    transform: translateY(-32px);
+    color: rgb(234, 233, 233);
+    cursor: pointer;
+
+}
+
+input {
+    border: solid transparent;
+    height: 45px;
+    width: 280px;
+    padding-left: 8px;
+    border-radius: 6px;
+    background: rgba(0, 0, 0, 0.579);
+    color: rgb(234, 233, 233);
+    font-size: 16px;
+    
+}
+
+input:focus{
+    border-color: rgb(184, 0, 0);
+    outline: none;
+}
+
+a {
+    color: rgb(184, 0, 0);
+    
+}
+
+button {
+    background-color: rgb(184, 0, 0);
+    border: none;
+    border-radius: 6px;
+    padding: 10px 14px;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgb(150, 0, 0);
+}
+
+a:hover { 
+    color: rgb(150, 0, 0);
+}
+
